@@ -1360,7 +1360,13 @@
       "team1": "Ipswich Town FC",
       "team2": "Aston Villa FC",
       "date": "2026-11-28",
-      "time": "17:30"
+      "time": "17:30",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "Everton FC",

@@ -1588,13 +1588,25 @@
       "team1": "Elche CF",
       "team2": "Club Atlético de Madrid",
       "date": "2026-11-28",
-      "time": "17:30"
+      "time": "17:30",
+      "score": {
+        "ft": [
+          2,
+          3
+        ]
+      }
     },
     {
       "team1": "Real Madrid CF",
       "team2": "Deportivo Alavés",
       "date": "2026-11-28",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Valencia CF",

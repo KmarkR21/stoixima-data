@@ -1456,19 +1456,37 @@
       "team1": "Frosinone Calcio",
       "team2": "Parma Calcio 1913",
       "date": "2026-11-28",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
     },
     {
       "team1": "Torino FC",
       "team2": "SS Lazio",
       "date": "2026-11-28",
-      "time": "17:00"
+      "time": "17:00",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "FC Internazionale Milano",
       "team2": "Genoa CFC",
       "date": "2026-11-28",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "team1": "Udinese Calcio",

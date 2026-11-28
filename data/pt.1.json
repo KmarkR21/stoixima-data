@@ -1216,13 +1216,25 @@
       "team1": "Académico de Viseu FC",
       "team2": "FC Alverca",
       "date": "2026-11-28",
-      "time": "18:00"
+      "time": "18:00",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Vitória SC",
       "team2": "CF Estrela da Amadora",
       "date": "2026-11-28",
-      "time": "20:30"
+      "time": "20:30",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Gil Vicente FC",

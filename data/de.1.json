@@ -1144,7 +1144,13 @@
       "team1": "VfB Stuttgart",
       "team2": "Eintracht Frankfurt",
       "date": "2026-11-28",
-      "time": "17:30"
+      "time": "17:30",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "SC Freiburg",
