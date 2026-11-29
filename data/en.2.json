@@ -2584,7 +2584,13 @@
       "team1": "Swansea City AFC",
       "team2": "Cardiff City FC",
       "date": "2026-11-29",
-      "time": "12:00"
+      "time": "12:00",
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
     },
     {
       "team1": "Sheffield United FC",

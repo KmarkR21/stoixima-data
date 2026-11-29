@@ -1492,13 +1492,25 @@
       "team1": "Udinese Calcio",
       "team2": "ACF Fiorentina",
       "date": "2026-11-29",
-      "time": "11:30"
+      "time": "11:30",
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "team1": "US Sassuolo Calcio",
       "team2": "SSC Napoli",
       "date": "2026-11-29",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "AS Roma",
