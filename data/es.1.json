@@ -1612,13 +1612,7 @@
       "team1": "Valencia CF",
       "team2": "CA Osasuna",
       "date": "2026-11-29",
-      "time": "13:00",
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "time": "13:00"
     },
     {
       "team1": "RC Deportivo La Coruña",

@@ -1432,7 +1432,13 @@
       "team1": "Arsenal FC",
       "team2": "Manchester City FC",
       "date": "2026-11-29",
-      "time": "16:30"
+      "time": "16:30",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "Coventry City FC",
