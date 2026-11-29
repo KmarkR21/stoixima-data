@@ -1336,37 +1336,19 @@
       "team1": "Leeds United FC",
       "team2": "Coventry City FC",
       "date": "2026-11-28",
-      "time": "15:00",
-      "score": {
-        "ft": [
-          3,
-          0
-        ]
-      }
+      "time": "15:00"
     },
     {
       "team1": "Manchester United FC",
       "team2": "Brentford FC",
       "date": "2026-11-28",
-      "time": "15:00",
-      "score": {
-        "ft": [
-          0,
-          4
-        ]
-      }
+      "time": "15:00"
     },
     {
       "team1": "Ipswich Town FC",
       "team2": "Aston Villa FC",
       "date": "2026-11-28",
-      "time": "17:30",
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "time": "17:30"
     },
     {
       "team1": "Everton FC",
