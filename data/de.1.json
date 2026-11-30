@@ -1156,19 +1156,37 @@
       "team1": "SC Freiburg",
       "team2": "RB Leipzig",
       "date": "2026-11-29",
-      "time": "14:30"
+      "time": "14:30",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "TSG 1899 Hoffenheim",
       "team2": "FC Augsburg",
       "date": "2026-11-29",
-      "time": "16:30"
+      "time": "16:30",
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "team1": "Borussia Dortmund",
       "team2": "Bayer 04 Leverkusen",
       "date": "2026-11-29",
-      "time": "18:30"
+      "time": "18:30",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "FC Bayern München",
