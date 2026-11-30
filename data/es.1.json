@@ -1801,10 +1801,28 @@
       "time": "20:00"
     },
     {
-      "team1": "Athletic Club",
-      "team2": "Real Betis Balompié",
-      "date": "2026-12-20",
-      "time": "00:00"
+      "team1": "Sevilla FC",
+      "team2": "Real Racing Club de Santander",
+      "date": "2026-12-19",
+      "time": "13:00"
+    },
+    {
+      "team1": "Valencia CF",
+      "team2": "RCD Espanyol de Barcelona",
+      "date": "2026-12-19",
+      "time": "15:15"
+    },
+    {
+      "team1": "CA Osasuna",
+      "team2": "Villarreal CF",
+      "date": "2026-12-19",
+      "time": "17:30"
+    },
+    {
+      "team1": "FC Barcelona",
+      "team2": "Real Sociedad de Fútbol",
+      "date": "2026-12-19",
+      "time": "20:00"
     },
     {
       "team1": "Getafe CF",
@@ -1813,52 +1831,34 @@
       "time": "00:00"
     },
     {
-      "team1": "Deportivo Alavés",
-      "team2": "Elche CF",
+      "team1": "Rayo Vallecano de Madrid",
+      "team2": "Málaga CF",
       "date": "2026-12-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "Valencia CF",
-      "team2": "RCD Espanyol de Barcelona",
-      "date": "2026-12-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "CA Osasuna",
-      "team2": "Villarreal CF",
-      "date": "2026-12-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "FC Barcelona",
-      "team2": "Real Sociedad de Fútbol",
-      "date": "2026-12-20",
-      "time": "00:00"
+      "time": "13:00"
     },
     {
       "team1": "RC Celta de Vigo",
       "team2": "Club Atlético de Madrid",
       "date": "2026-12-20",
-      "time": "00:00"
+      "time": "15:15"
     },
     {
-      "team1": "Rayo Vallecano de Madrid",
-      "team2": "Málaga CF",
+      "team1": "Deportivo Alavés",
+      "team2": "Elche CF",
       "date": "2026-12-20",
-      "time": "00:00"
+      "time": "17:30"
     },
     {
       "team1": "RC Deportivo La Coruña",
       "team2": "Real Madrid CF",
       "date": "2026-12-20",
-      "time": "00:00"
+      "time": "20:00"
     },
     {
-      "team1": "Sevilla FC",
-      "team2": "Real Racing Club de Santander",
-      "date": "2026-12-20",
-      "time": "00:00"
+      "team1": "Athletic Club",
+      "team2": "Real Betis Balompié",
+      "date": "2026-12-21",
+      "time": "20:00"
     },
     {
       "team1": "Real Madrid CF",
