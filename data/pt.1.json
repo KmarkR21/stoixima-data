@@ -1264,13 +1264,25 @@
       "team1": "Casa Pia AC",
       "team2": "Sporting Clube de Braga",
       "date": "2026-11-30",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Sport Lisboa e Benfica",
       "team2": "FC Famalicão",
       "date": "2026-11-30",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "team1": "Sporting Clube de Portugal",
