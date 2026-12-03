@@ -1456,49 +1456,97 @@
       "team1": "Liverpool FC",
       "team2": "Sunderland AFC",
       "date": "2026-12-02",
-      "time": "19:30"
+      "time": "19:30",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "Hull City AFC",
       "team2": "Nottingham Forest FC",
       "date": "2026-12-02",
-      "time": "19:30"
+      "time": "19:30",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Chelsea FC",
       "team2": "Crystal Palace FC",
       "date": "2026-12-02",
-      "time": "19:30"
+      "time": "19:30",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "Manchester City FC",
       "team2": "Leeds United FC",
       "date": "2026-12-02",
-      "time": "19:30"
+      "time": "19:30",
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "team1": "Aston Villa FC",
       "team2": "Everton FC",
       "date": "2026-12-02",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "Brentford FC",
       "team2": "Arsenal FC",
       "date": "2026-12-02",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Newcastle United FC",
       "team2": "Manchester United FC",
       "date": "2026-12-02",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "AFC Bournemouth",
       "team2": "Brighton & Hove Albion FC",
       "date": "2026-12-02",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "Tottenham Hotspur FC",

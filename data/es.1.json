@@ -1672,13 +1672,25 @@
       "team1": "Real Sociedad de Fútbol",
       "team2": "Real Madrid CF",
       "date": "2026-12-02",
-      "time": "18:00"
+      "time": "18:00",
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "team1": "FC Barcelona",
       "team2": "Club Atlético de Madrid",
       "date": "2026-12-02",
-      "time": "20:30"
+      "time": "20:30",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "Deportivo Alavés",
