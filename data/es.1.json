@@ -1843,12 +1843,6 @@
       "time": "20:00"
     },
     {
-      "team1": "Getafe CF",
-      "team2": "Levante UD",
-      "date": "2026-12-20",
-      "time": "00:00"
-    },
-    {
       "team1": "Rayo Vallecano de Madrid",
       "team2": "Málaga CF",
       "date": "2026-12-20",
@@ -1859,6 +1853,12 @@
       "team2": "Club Atlético de Madrid",
       "date": "2026-12-20",
       "time": "15:15"
+    },
+    {
+      "team1": "Getafe CF",
+      "team2": "Levante UD",
+      "date": "2026-12-20",
+      "time": "17:30"
     },
     {
       "team1": "Deportivo Alavés",
