@@ -1708,19 +1708,37 @@
       "team1": "Real Racing Club de Santander",
       "team2": "RC Deportivo La Coruña",
       "date": "2026-12-05",
-      "time": "13:00"
+      "time": "13:00",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Rayo Vallecano de Madrid",
       "team2": "Levante UD",
       "date": "2026-12-05",
-      "time": "15:15"
+      "time": "15:15",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "Villarreal CF",
       "team2": "Real Sociedad de Fútbol",
       "date": "2026-12-05",
-      "time": "17:30"
+      "time": "17:30",
+      "score": {
+        "ft": [
+          3,
+          1
+        ]
+      }
     },
     {
       "team1": "FC Barcelona",

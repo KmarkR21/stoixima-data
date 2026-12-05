@@ -1300,13 +1300,25 @@
       "team1": "CD Nacional",
       "team2": "Sport Lisboa e Benfica",
       "date": "2026-12-05",
-      "time": "15:30"
+      "time": "15:30",
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "team1": "CD Santa Clara",
       "team2": "FC Porto",
       "date": "2026-12-05",
-      "time": "18:00"
+      "time": "18:00",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "Sporting Clube de Braga",

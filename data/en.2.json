@@ -2608,61 +2608,121 @@
       "team1": "Bristol City FC",
       "team2": "Swansea City AFC",
       "date": "2026-12-05",
-      "time": "12:30"
+      "time": "12:30",
+      "score": {
+        "ft": [
+          2,
+          4
+        ]
+      }
     },
     {
       "team1": "Bolton Wanderers FC",
       "team2": "Blackburn Rovers FC",
       "date": "2026-12-05",
-      "time": "12:30"
+      "time": "12:30",
+      "score": {
+        "ft": [
+          3,
+          1
+        ]
+      }
     },
     {
       "team1": "Watford FC",
       "team2": "Millwall FC",
       "date": "2026-12-05",
-      "time": "12:30"
+      "time": "12:30",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Middlesbrough FC",
       "team2": "Derby County FC",
       "date": "2026-12-05",
-      "time": "12:30"
+      "time": "12:30",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Cardiff City FC",
       "team2": "Lincoln City FC",
       "date": "2026-12-05",
-      "time": "15:00"
+      "time": "15:00",
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "team1": "Norwich City FC",
       "team2": "Wrexham AFC",
       "date": "2026-12-05",
-      "time": "15:00"
+      "time": "15:00",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Charlton Athletic FC",
       "team2": "Birmingham City FC",
       "date": "2026-12-05",
-      "time": "15:00"
+      "time": "15:00",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "Wolverhampton Wanderers FC",
       "team2": "Southampton FC",
       "date": "2026-12-05",
-      "time": "15:00"
+      "time": "15:00",
+      "score": {
+        "ft": [
+          4,
+          1
+        ]
+      }
     },
     {
       "team1": "Portsmouth FC",
       "team2": "West Bromwich Albion FC",
       "date": "2026-12-05",
-      "time": "15:00"
+      "time": "15:00",
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "team1": "Stoke City FC",
       "team2": "Queens Park Rangers FC",
       "date": "2026-12-05",
-      "time": "15:00"
+      "time": "15:00",
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "team1": "Burnley FC",
