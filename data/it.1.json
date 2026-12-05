@@ -1564,7 +1564,13 @@
       "team1": "Bologna FC 1909",
       "team2": "AS Roma",
       "date": "2026-12-04",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "team1": "AC Monza",

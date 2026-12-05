@@ -1300,7 +1300,13 @@
       "team1": "Toulouse FC",
       "team2": "Paris Saint-Germain FC",
       "date": "2026-12-04",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "team1": "Lille OSC",

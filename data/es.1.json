@@ -1696,7 +1696,13 @@
       "team1": "Deportivo Alavés",
       "team2": "RCD Espanyol de Barcelona",
       "date": "2026-12-04",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "Real Racing Club de Santander",

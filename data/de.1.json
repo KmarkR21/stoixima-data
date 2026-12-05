@@ -1192,7 +1192,13 @@
       "team1": "FC Bayern München",
       "team2": "SC Paderborn 07",
       "date": "2026-12-04",
-      "time": "19:30"
+      "time": "19:30",
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "team1": "1. FC Union Berlin",

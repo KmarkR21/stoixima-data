@@ -1516,7 +1516,13 @@
       "team1": "Telstar 1963",
       "team2": "FC Groningen",
       "date": "2026-12-04",
-      "time": "19:00"
+      "time": "19:00",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Willem II Tilburg",

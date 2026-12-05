@@ -1288,7 +1288,13 @@
       "team1": "Sporting Clube de Portugal",
       "team2": "CS Marítimo",
       "date": "2026-12-04",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "team1": "CD Nacional",
