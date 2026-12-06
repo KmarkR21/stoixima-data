@@ -1528,25 +1528,49 @@
       "team1": "Willem II Tilburg",
       "team2": "Feyenoord Rotterdam",
       "date": "2026-12-05",
-      "time": "15:30"
+      "time": "15:30",
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "team1": "Sparta Rotterdam",
       "team2": "NEC",
       "date": "2026-12-05",
-      "time": "17:45"
+      "time": "17:45",
+      "score": {
+        "ft": [
+          0,
+          3
+        ]
+      }
     },
     {
       "team1": "AZ",
       "team2": "PSV",
       "date": "2026-12-05",
-      "time": "19:00"
+      "time": "19:00",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Fortuna Sittard",
       "team2": "PEC Zwolle",
       "date": "2026-12-05",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "SC Heerenveen",
