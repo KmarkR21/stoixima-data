@@ -1573,28 +1573,46 @@
       }
     },
     {
+      "team1": "ADO Den Haag",
+      "team2": "SBV Excelsior",
+      "date": "2026-12-06",
+      "time": "00:00"
+    },
+    {
       "team1": "SC Heerenveen",
       "team2": "SC Cambuur-Leeuwarden",
       "date": "2026-12-06",
-      "time": "11:15"
+      "time": "11:15",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "AFC Ajax",
       "team2": "FC Utrecht",
       "date": "2026-12-06",
-      "time": "13:30"
+      "time": "13:30",
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "team1": "Go Ahead Eagles",
       "team2": "FC Twente '65",
       "date": "2026-12-06",
-      "time": "13:30"
-    },
-    {
-      "team1": "ADO Den Haag",
-      "team2": "SBV Excelsior",
-      "date": "2026-12-06",
-      "time": "15:45"
+      "time": "13:30",
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "team1": "FC Utrecht",

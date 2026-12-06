@@ -1336,19 +1336,37 @@
       "team1": "CF Estrela da Amadora",
       "team2": "Gil Vicente FC",
       "date": "2026-12-06",
-      "time": "15:30"
+      "time": "15:30",
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "team1": "Rio Ave FC",
       "team2": "Casa Pia AC",
       "date": "2026-12-06",
-      "time": "15:30"
+      "time": "15:30",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "GD Estoril Praia",
       "team2": "Vitória SC",
       "date": "2026-12-06",
-      "time": "18:00"
+      "time": "18:00",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "FC Famalicão",
