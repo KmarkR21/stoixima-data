@@ -1324,7 +1324,13 @@
       "team1": "Sporting Clube de Braga",
       "team2": "FC Arouca",
       "date": "2026-12-05",
-      "time": "20:30"
+      "time": "20:30",
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "team1": "CF Estrela da Amadora",

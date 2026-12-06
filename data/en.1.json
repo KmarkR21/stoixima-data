@@ -1636,7 +1636,13 @@
       "team1": "Brentford FC",
       "team2": "Manchester City FC",
       "date": "2026-12-05",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Newcastle United FC",
