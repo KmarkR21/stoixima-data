@@ -1312,49 +1312,97 @@
       "team1": "Lille OSC",
       "team2": "AJ Auxerre",
       "date": "2026-12-05",
-      "time": "16:15"
+      "time": "16:15",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "AS Monaco FC",
       "team2": "Angers SCO",
       "date": "2026-12-05",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "Racing Club de Lens",
       "team2": "Le Havre AC",
       "date": "2026-12-05",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "team1": "RC Strasbourg Alsace",
       "team2": "FC Lorient",
       "date": "2026-12-05",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "team1": "Paris FC",
       "team2": "Le Mans FC",
       "date": "2026-12-05",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "ES Troyes AC",
       "team2": "Olympique Lyonnais",
       "date": "2026-12-06",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Stade Rennais FC 1901",
       "team2": "Stade Brestois 29",
       "date": "2026-12-06",
-      "time": "16:15"
+      "time": "16:15",
+      "score": {
+        "ft": [
+          4,
+          3
+        ]
+      }
     },
     {
       "team1": "Olympique de Marseille",
       "team2": "OGC Nice",
       "date": "2026-12-06",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "team1": "AJ Auxerre",
