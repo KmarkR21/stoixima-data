@@ -1384,7 +1384,13 @@
       "team1": "FC Alverca",
       "team2": "Moreirense FC",
       "date": "2026-12-07",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          4,
+          2
+        ]
+      }
     },
     {
       "team1": "Académico de Viseu FC",

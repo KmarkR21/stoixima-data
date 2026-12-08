@@ -1804,7 +1804,13 @@
       "team1": "Sevilla FC",
       "team2": "Málaga CF",
       "date": "2026-12-07",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          6,
+          1
+        ]
+      }
     },
     {
       "team1": "Rayo Vallecano de Madrid",
