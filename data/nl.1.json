@@ -1618,19 +1618,37 @@
       "team1": "FC Utrecht",
       "team2": "Fortuna Sittard",
       "date": "2026-12-12",
-      "time": "15:30"
+      "time": "15:30",
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "team1": "SC Heerenveen",
       "team2": "Go Ahead Eagles",
       "date": "2026-12-12",
-      "time": "17:45"
+      "time": "17:45",
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
     },
     {
       "team1": "PEC Zwolle",
       "team2": "SBV Excelsior",
       "date": "2026-12-12",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "team1": "PSV",

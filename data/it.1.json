@@ -1684,25 +1684,49 @@
       "team1": "Udinese Calcio",
       "team2": "Frosinone Calcio",
       "date": "2026-12-11",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          2,
+          3
+        ]
+      }
     },
     {
       "team1": "Cagliari Calcio",
       "team2": "Venezia FC",
       "date": "2026-12-12",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "US Lecce",
       "team2": "US Sassuolo Calcio",
       "date": "2026-12-12",
-      "time": "17:00"
+      "time": "17:00",
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "team1": "Como 1907",
       "team2": "Bologna FC 1909",
       "date": "2026-12-12",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "SS Lazio",

@@ -1828,31 +1828,61 @@
       "team1": "Elche CF",
       "team2": "Sevilla FC",
       "date": "2026-12-11",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "Levante UD",
       "team2": "Deportivo Alavés",
       "date": "2026-12-12",
-      "time": "13:00"
+      "time": "13:00",
+      "score": {
+        "ft": [
+          3,
+          3
+        ]
+      }
     },
     {
       "team1": "Villarreal CF",
       "team2": "Rayo Vallecano de Madrid",
       "date": "2026-12-12",
-      "time": "15:15"
+      "time": "15:15",
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "team1": "Málaga CF",
       "team2": "FC Barcelona",
       "date": "2026-12-12",
-      "time": "17:30"
+      "time": "17:30",
+      "score": {
+        "ft": [
+          0,
+          6
+        ]
+      }
     },
     {
       "team1": "Real Betis Balompié",
       "team2": "Real Racing Club de Santander",
       "date": "2026-12-12",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Club Atlético de Madrid",
