@@ -1654,19 +1654,37 @@
       "team1": "PSV",
       "team2": "Telstar 1963",
       "date": "2026-12-13",
-      "time": "11:15"
+      "time": "11:15",
+      "score": {
+        "ft": [
+          4,
+          1
+        ]
+      }
     },
     {
       "team1": "FC Groningen",
       "team2": "Feyenoord Rotterdam",
       "date": "2026-12-13",
-      "time": "13:30"
+      "time": "13:30",
+      "score": {
+        "ft": [
+          6,
+          5
+        ]
+      }
     },
     {
       "team1": "Willem II Tilburg",
       "team2": "ADO Den Haag",
       "date": "2026-12-13",
-      "time": "13:30"
+      "time": "13:30",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "AZ",

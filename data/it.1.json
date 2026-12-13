@@ -1732,7 +1732,13 @@
       "team1": "SS Lazio",
       "team2": "AS Roma",
       "date": "2026-12-13",
-      "time": "11:30"
+      "time": "11:30",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "FC Internazionale Milano",

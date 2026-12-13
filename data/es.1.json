@@ -1888,7 +1888,13 @@
       "team1": "Club Atlético de Madrid",
       "team2": "Valencia CF",
       "date": "2026-12-13",
-      "time": "13:00"
+      "time": "13:00",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "RC Deportivo La Coruña",
