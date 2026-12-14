@@ -1480,19 +1480,37 @@
       "team1": "FC Lorient",
       "team2": "Lille OSC",
       "date": "2026-12-13",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "team1": "Stade Rennais FC 1901",
       "team2": "AS Monaco FC",
       "date": "2026-12-13",
-      "time": "16:15"
+      "time": "16:15",
+      "score": {
+        "ft": [
+          4,
+          2
+        ]
+      }
     },
     {
       "team1": "Olympique Lyonnais",
       "team2": "Olympique de Marseille",
       "date": "2026-12-13",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Stade Brestois 29",

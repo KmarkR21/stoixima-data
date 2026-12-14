@@ -1396,49 +1396,97 @@
       "team1": "Académico de Viseu FC",
       "team2": "FC Arouca",
       "date": "2026-12-11",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "GD Estoril Praia",
       "team2": "CD Santa Clara",
       "date": "2026-12-12",
-      "time": "15:30"
+      "time": "15:30",
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "team1": "CS Marítimo",
       "team2": "Rio Ave FC",
       "date": "2026-12-12",
-      "time": "18:00"
+      "time": "18:00",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Gil Vicente FC",
       "team2": "Sporting Clube de Portugal",
       "date": "2026-12-12",
-      "time": "20:30"
+      "time": "20:30",
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "team1": "Casa Pia AC",
       "team2": "CD Nacional",
       "date": "2026-12-13",
-      "time": "15:30"
+      "time": "15:30",
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "team1": "Moreirense FC",
       "team2": "FC Famalicão",
       "date": "2026-12-13",
-      "time": "15:30"
+      "time": "15:30",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "Vitória SC",
       "team2": "FC Alverca",
       "date": "2026-12-13",
-      "time": "18:00"
+      "time": "18:00",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "FC Porto",
       "team2": "CF Estrela da Amadora",
       "date": "2026-12-13",
-      "time": "20:30"
+      "time": "20:30",
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "team1": "Sport Lisboa e Benfica",

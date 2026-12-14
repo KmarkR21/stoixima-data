@@ -1690,13 +1690,25 @@
       "team1": "AZ",
       "team2": "NEC",
       "date": "2026-12-13",
-      "time": "15:45"
+      "time": "15:45",
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "team1": "AFC Ajax",
       "team2": "SC Cambuur-Leeuwarden",
       "date": "2026-12-13",
-      "time": "19:00"
+      "time": "19:00",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "Telstar 1963",

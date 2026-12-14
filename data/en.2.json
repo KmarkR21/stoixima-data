@@ -3016,7 +3016,13 @@
       "team1": "Lincoln City FC",
       "team2": "Norwich City FC",
       "date": "2026-12-13",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "West Bromwich Albion FC",

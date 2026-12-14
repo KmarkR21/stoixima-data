@@ -1900,19 +1900,37 @@
       "team1": "RC Deportivo La Coruña",
       "team2": "Athletic Club",
       "date": "2026-12-13",
-      "time": "15:15"
+      "time": "15:15",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Real Sociedad de Fútbol",
       "team2": "Getafe CF",
       "date": "2026-12-13",
-      "time": "17:30"
+      "time": "17:30",
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "team1": "Real Madrid CF",
       "team2": "CA Osasuna",
       "date": "2026-12-13",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          5,
+          0
+        ]
+      }
     },
     {
       "team1": "RCD Espanyol de Barcelona",

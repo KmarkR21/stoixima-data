@@ -1732,31 +1732,61 @@
       "team1": "Sunderland AFC",
       "team2": "Nottingham Forest FC",
       "date": "2026-12-13",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "Brighton & Hove Albion FC",
       "team2": "Everton FC",
       "date": "2026-12-13",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "Arsenal FC",
       "team2": "AFC Bournemouth",
       "date": "2026-12-13",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          4,
+          1
+        ]
+      }
     },
     {
       "team1": "Coventry City FC",
       "team2": "Aston Villa FC",
       "date": "2026-12-13",
-      "time": "16:30"
+      "time": "16:30",
+      "score": {
+        "ft": [
+          0,
+          6
+        ]
+      }
     },
     {
       "team1": "Crystal Palace FC",
       "team2": "Manchester United FC",
       "date": "2026-12-13",
-      "time": "19:00"
+      "time": "19:00",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "Hull City AFC",
