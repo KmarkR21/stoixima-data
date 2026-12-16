@@ -1492,7 +1492,13 @@
       "team1": "Sport Lisboa e Benfica",
       "team2": "Sporting Clube de Braga",
       "date": "2026-12-14",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "team1": "FC Alverca",

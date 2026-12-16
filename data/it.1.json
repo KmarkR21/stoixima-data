@@ -1780,13 +1780,25 @@
       "team1": "Atalanta BC",
       "team2": "Genoa CFC",
       "date": "2026-12-14",
-      "time": "17:30"
+      "time": "17:30",
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
     },
     {
       "team1": "Juventus FC",
       "team2": "AC Monza",
       "date": "2026-12-14",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Frosinone Calcio",
