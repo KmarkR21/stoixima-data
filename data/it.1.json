@@ -1804,13 +1804,25 @@
       "team1": "Frosinone Calcio",
       "team2": "SS Lazio",
       "date": "2026-12-18",
-      "time": "17:30"
+      "time": "17:30",
+      "score": {
+        "ft": [
+          2,
+          6
+        ]
+      }
     },
     {
       "team1": "US Lecce",
       "team2": "FC Internazionale Milano",
       "date": "2026-12-18",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          1,
+          5
+        ]
+      }
     },
     {
       "team1": "US Sassuolo Calcio",

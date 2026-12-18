@@ -1408,7 +1408,13 @@
       "team1": "FC Bayern München",
       "team2": "SV Werder Bremen",
       "date": "2026-12-18",
-      "time": "19:30"
+      "time": "19:30",
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "team1": "SV 07 Elversberg",
