@@ -1573,12 +1573,6 @@
       }
     },
     {
-      "team1": "ADO Den Haag",
-      "team2": "SBV Excelsior",
-      "date": "2026-12-06",
-      "time": "00:00"
-    },
-    {
       "team1": "SC Heerenveen",
       "team2": "SC Cambuur-Leeuwarden",
       "date": "2026-12-06",
@@ -1819,12 +1813,6 @@
       "time": "15:45"
     },
     {
-      "team1": "SC Heerenveen",
-      "team2": "Sparta Rotterdam",
-      "date": "2027-01-15",
-      "time": "19:00"
-    },
-    {
       "team1": "Telstar 1963",
       "team2": "NEC",
       "date": "2027-01-16",
@@ -1835,6 +1823,12 @@
       "team2": "Feyenoord Rotterdam",
       "date": "2027-01-16",
       "time": "17:45"
+    },
+    {
+      "team1": "SC Heerenveen",
+      "team2": "Sparta Rotterdam",
+      "date": "2027-01-16",
+      "time": "19:00"
     },
     {
       "team1": "ADO Den Haag",
@@ -1979,6 +1973,12 @@
       "team2": "NEC",
       "date": "2027-01-31",
       "time": "15:45"
+    },
+    {
+      "team1": "ADO Den Haag",
+      "team2": "SBV Excelsior",
+      "date": "2027-02-05",
+      "time": "20:00"
     },
     {
       "team1": "FC Twente '65",
