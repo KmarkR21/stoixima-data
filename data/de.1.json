@@ -1675,58 +1675,58 @@
       "time": "18:30"
     },
     {
+      "team1": "FC Augsburg",
+      "team2": "Eintracht Frankfurt",
+      "date": "2027-01-29",
+      "time": "19:30"
+    },
+    {
       "team1": "SV 07 Elversberg",
       "team2": "Borussia Mönchengladbach",
       "date": "2027-01-30",
-      "time": "00:00"
-    },
-    {
-      "team1": "FC Augsburg",
-      "team2": "Eintracht Frankfurt",
-      "date": "2027-01-30",
-      "time": "00:00"
+      "time": "14:30"
     },
     {
       "team1": "1. FSV Mainz 05",
       "team2": "Hamburger SV",
       "date": "2027-01-30",
-      "time": "00:00"
+      "time": "14:30"
     },
     {
       "team1": "RB Leipzig",
       "team2": "SV Werder Bremen",
       "date": "2027-01-30",
-      "time": "00:00"
-    },
-    {
-      "team1": "1. FC Köln",
-      "team2": "VfB Stuttgart",
-      "date": "2027-01-30",
-      "time": "00:00"
-    },
-    {
-      "team1": "1. FC Union Berlin",
-      "team2": "Bayer 04 Leverkusen",
-      "date": "2027-01-30",
-      "time": "00:00"
+      "time": "14:30"
     },
     {
       "team1": "SC Freiburg",
       "team2": "SC Paderborn 07",
       "date": "2027-01-30",
-      "time": "00:00"
-    },
-    {
-      "team1": "Borussia Dortmund",
-      "team2": "TSG 1899 Hoffenheim",
-      "date": "2027-01-30",
-      "time": "00:00"
+      "time": "14:30"
     },
     {
       "team1": "FC Bayern München",
       "team2": "FC Schalke 04",
       "date": "2027-01-30",
-      "time": "00:00"
+      "time": "17:30"
+    },
+    {
+      "team1": "1. FC Union Berlin",
+      "team2": "Bayer 04 Leverkusen",
+      "date": "2027-01-31",
+      "time": "14:30"
+    },
+    {
+      "team1": "Borussia Dortmund",
+      "team2": "TSG 1899 Hoffenheim",
+      "date": "2027-01-31",
+      "time": "16:30"
+    },
+    {
+      "team1": "1. FC Köln",
+      "team2": "VfB Stuttgart",
+      "date": "2027-01-31",
+      "time": "18:30"
     },
     {
       "team1": "Eintracht Frankfurt",
