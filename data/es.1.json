@@ -1948,7 +1948,13 @@
       "team1": "Sevilla FC",
       "team2": "Real Racing Club de Santander",
       "date": "2026-12-19",
-      "time": "13:00"
+      "time": "13:00",
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "team1": "Valencia CF",
