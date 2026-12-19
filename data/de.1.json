@@ -1468,7 +1468,13 @@
       "team1": "RB Leipzig",
       "team2": "Borussia Dortmund",
       "date": "2026-12-19",
-      "time": "17:30"
+      "time": "17:30",
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "team1": "SC Freiburg",

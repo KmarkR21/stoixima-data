@@ -1960,13 +1960,25 @@
       "team1": "Valencia CF",
       "team2": "RCD Espanyol de Barcelona",
       "date": "2026-12-19",
-      "time": "15:15"
+      "time": "15:15",
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "team1": "CA Osasuna",
       "team2": "Villarreal CF",
       "date": "2026-12-19",
-      "time": "17:30"
+      "time": "17:30",
+      "score": {
+        "ft": [
+          1,
+          3
+        ]
+      }
     },
     {
       "team1": "FC Barcelona",
