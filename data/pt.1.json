@@ -1516,7 +1516,13 @@
       "team1": "FC Arouca",
       "team2": "Casa Pia AC",
       "date": "2026-12-19",
-      "time": "20:30"
+      "time": "20:30",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "CD Nacional",

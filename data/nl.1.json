@@ -1744,7 +1744,13 @@
       "team1": "FC Utrecht",
       "team2": "SC Heerenveen",
       "date": "2026-12-19",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "NEC",

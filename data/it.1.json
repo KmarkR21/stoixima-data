@@ -1852,7 +1852,13 @@
       "team1": "AS Roma",
       "team2": "Juventus FC",
       "date": "2026-12-19",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          0,
+          3
+        ]
+      }
     },
     {
       "team1": "ACF Fiorentina",

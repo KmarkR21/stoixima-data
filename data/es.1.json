@@ -1984,7 +1984,13 @@
       "team1": "FC Barcelona",
       "team2": "Real Sociedad de Fútbol",
       "date": "2026-12-19",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
     },
     {
       "team1": "Rayo Vallecano de Madrid",
