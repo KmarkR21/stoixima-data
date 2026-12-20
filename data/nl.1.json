@@ -1768,19 +1768,37 @@
       "team1": "SC Cambuur-Leeuwarden",
       "team2": "FC Groningen",
       "date": "2026-12-20",
-      "time": "13:30"
+      "time": "13:30",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Feyenoord Rotterdam",
       "team2": "FC Twente '65",
       "date": "2026-12-20",
-      "time": "13:30"
+      "time": "13:30",
+      "score": {
+        "ft": [
+          1,
+          4
+        ]
+      }
     },
     {
       "team1": "Go Ahead Eagles",
       "team2": "AFC Ajax",
       "date": "2026-12-20",
-      "time": "15:45"
+      "time": "15:45",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "PSV",

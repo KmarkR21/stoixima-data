@@ -1480,13 +1480,25 @@
       "team1": "SC Freiburg",
       "team2": "VfB Stuttgart",
       "date": "2026-12-20",
-      "time": "14:30"
+      "time": "14:30",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "1. FC Union Berlin",
       "team2": "TSG 1899 Hoffenheim",
       "date": "2026-12-20",
-      "time": "16:30"
+      "time": "16:30",
+      "score": {
+        "ft": [
+          1,
+          5
+        ]
+      }
     },
     {
       "team1": "FC Schalke 04",

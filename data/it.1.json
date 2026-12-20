@@ -1876,19 +1876,37 @@
       "team1": "Torino FC",
       "team2": "Cagliari Calcio",
       "date": "2026-12-20",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "team1": "Venezia FC",
       "team2": "AC Monza",
       "date": "2026-12-20",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Genoa CFC",
       "team2": "Udinese Calcio",
       "date": "2026-12-20",
-      "time": "17:00"
+      "time": "17:00",
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "team1": "Atalanta BC",
