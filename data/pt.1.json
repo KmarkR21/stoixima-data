@@ -1504,31 +1504,61 @@
       "team1": "FC Alverca",
       "team2": "Gil Vicente FC",
       "date": "2026-12-19",
-      "time": "18:00"
+      "time": "18:00",
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "team1": "FC Arouca",
       "team2": "Casa Pia AC",
       "date": "2026-12-19",
-      "time": "20:30"
+      "time": "20:30",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "CD Nacional",
       "team2": "Moreirense FC",
       "date": "2026-12-20",
-      "time": "15:30"
+      "time": "15:30",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "CF Estrela da Amadora",
       "team2": "CS Marítimo",
       "date": "2026-12-20",
-      "time": "18:00"
+      "time": "18:00",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "CD Santa Clara",
       "team2": "Vitória SC",
       "date": "2026-12-20",
-      "time": "20:30"
+      "time": "20:30",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Rio Ave FC",

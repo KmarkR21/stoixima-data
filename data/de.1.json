@@ -1420,85 +1420,43 @@
       "team1": "SV 07 Elversberg",
       "team2": "Hamburger SV",
       "date": "2026-12-19",
-      "time": "14:30",
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "time": "14:30"
     },
     {
       "team1": "Bayer 04 Leverkusen",
       "team2": "Eintracht Frankfurt",
       "date": "2026-12-19",
-      "time": "14:30",
-      "score": {
-        "ft": [
-          4,
-          1
-        ]
-      }
+      "time": "14:30"
     },
     {
       "team1": "1. FSV Mainz 05",
       "team2": "1. FC Köln",
       "date": "2026-12-19",
-      "time": "14:30",
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "time": "14:30"
     },
     {
       "team1": "FC Augsburg",
       "team2": "SC Paderborn 07",
       "date": "2026-12-19",
-      "time": "14:30",
-      "score": {
-        "ft": [
-          3,
-          2
-        ]
-      }
+      "time": "14:30"
     },
     {
       "team1": "RB Leipzig",
       "team2": "Borussia Dortmund",
       "date": "2026-12-19",
-      "time": "17:30",
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
+      "time": "17:30"
     },
     {
       "team1": "SC Freiburg",
       "team2": "VfB Stuttgart",
       "date": "2026-12-20",
-      "time": "14:30",
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "time": "14:30"
     },
     {
       "team1": "1. FC Union Berlin",
       "team2": "TSG 1899 Hoffenheim",
       "date": "2026-12-20",
-      "time": "16:30",
-      "score": {
-        "ft": [
-          1,
-          5
-        ]
-      }
+      "time": "16:30"
     },
     {
       "team1": "FC Schalke 04",

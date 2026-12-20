@@ -1912,7 +1912,13 @@
       "team1": "Atalanta BC",
       "team2": "SSC Napoli",
       "date": "2026-12-20",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "Cagliari Calcio",
