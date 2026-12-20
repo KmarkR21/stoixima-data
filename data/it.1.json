@@ -1864,7 +1864,13 @@
       "team1": "ACF Fiorentina",
       "team2": "Bologna FC 1909",
       "date": "2026-12-20",
-      "time": "11:30"
+      "time": "11:30",
+      "score": {
+        "ft": [
+          1,
+          3
+        ]
+      }
     },
     {
       "team1": "Torino FC",

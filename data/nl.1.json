@@ -1756,7 +1756,13 @@
       "team1": "NEC",
       "team2": "ADO Den Haag",
       "date": "2026-12-20",
-      "time": "11:15"
+      "time": "11:15",
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
     },
     {
       "team1": "SC Cambuur-Leeuwarden",
