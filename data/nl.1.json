@@ -1933,22 +1933,10 @@
       "time": "15:30"
     },
     {
-      "team1": "Feyenoord Rotterdam",
-      "team2": "PEC Zwolle",
-      "date": "2027-01-23",
-      "time": "17:45"
-    },
-    {
       "team1": "FC Twente '65",
       "team2": "SC Heerenveen",
       "date": "2027-01-23",
       "time": "19:00"
-    },
-    {
-      "team1": "PSV",
-      "team2": "ADO Den Haag",
-      "date": "2027-01-23",
-      "time": "20:00"
     },
     {
       "team1": "Go Ahead Eagles",
@@ -1957,20 +1945,14 @@
       "time": "11:15"
     },
     {
-      "team1": "NEC",
-      "team2": "Willem II Tilburg",
-      "date": "2027-01-24",
-      "time": "13:30"
-    },
-    {
       "team1": "Sparta Rotterdam",
       "team2": "FC Groningen",
       "date": "2027-01-24",
       "time": "13:30"
     },
     {
-      "team1": "AZ",
-      "team2": "FC Utrecht",
+      "team1": "NEC",
+      "team2": "Willem II Tilburg",
       "date": "2027-01-24",
       "time": "15:45"
     },
@@ -2029,610 +2011,628 @@
       "time": "15:45"
     },
     {
+      "team1": "FC Twente '65",
+      "team2": "Sparta Rotterdam",
+      "date": "2027-02-05",
+      "time": "17:45"
+    },
+    {
       "team1": "ADO Den Haag",
       "team2": "SBV Excelsior",
       "date": "2027-02-05",
       "time": "20:00"
     },
     {
-      "team1": "FC Twente '65",
+      "team1": "Feyenoord Rotterdam",
+      "team2": "PEC Zwolle",
+      "date": "2027-02-07",
+      "time": "13:30"
+    },
+    {
+      "team1": "AZ",
+      "team2": "FC Utrecht",
+      "date": "2027-02-07",
+      "time": "15:45"
+    },
+    {
+      "team1": "NEC",
       "team2": "Sparta Rotterdam",
-      "date": "2027-02-06",
-      "time": "00:00"
+      "date": "2027-02-09",
+      "time": "19:00"
     },
     {
-      "team1": "Telstar 1963",
-      "team2": "SC Heerenveen",
-      "date": "2027-02-13",
-      "time": "00:00"
-    },
-    {
-      "team1": "Fortuna Sittard",
+      "team1": "PSV",
       "team2": "ADO Den Haag",
-      "date": "2027-02-13",
-      "time": "00:00"
+      "date": "2027-02-10",
+      "time": "19:00"
+    },
+    {
+      "team1": "SC Cambuur-Leeuwarden",
+      "team2": "FC Utrecht",
+      "date": "2027-02-12",
+      "time": "19:00"
     },
     {
       "team1": "Feyenoord Rotterdam",
       "team2": "NEC",
       "date": "2027-02-13",
-      "time": "00:00"
-    },
-    {
-      "team1": "SC Cambuur-Leeuwarden",
-      "team2": "FC Utrecht",
-      "date": "2027-02-13",
-      "time": "00:00"
-    },
-    {
-      "team1": "PSV",
-      "team2": "FC Twente '65",
-      "date": "2027-02-13",
-      "time": "00:00"
+      "time": "15:30"
     },
     {
       "team1": "FC Groningen",
       "team2": "AZ",
       "date": "2027-02-13",
-      "time": "00:00"
+      "time": "17:45"
     },
     {
-      "team1": "Go Ahead Eagles",
-      "team2": "PEC Zwolle",
+      "team1": "PSV",
+      "team2": "FC Twente '65",
       "date": "2027-02-13",
-      "time": "00:00"
+      "time": "19:00"
     },
     {
-      "team1": "SBV Excelsior",
-      "team2": "AFC Ajax",
+      "team1": "Fortuna Sittard",
+      "team2": "ADO Den Haag",
       "date": "2027-02-13",
-      "time": "00:00"
+      "time": "20:00"
+    },
+    {
+      "team1": "Go Ahead Eagles",
+      "team2": "PEC Zwolle",
+      "date": "2027-02-14",
+      "time": "11:15"
+    },
+    {
+      "team1": "SBV Excelsior",
+      "team2": "AFC Ajax",
+      "date": "2027-02-14",
+      "time": "13:30"
     },
     {
       "team1": "Willem II Tilburg",
       "team2": "Sparta Rotterdam",
-      "date": "2027-02-13",
-      "time": "00:00"
+      "date": "2027-02-14",
+      "time": "13:30"
     },
     {
-      "team1": "NEC",
-      "team2": "Sparta Rotterdam",
-      "date": "2027-02-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "Feyenoord Rotterdam",
-      "team2": "Telstar 1963",
-      "date": "2027-02-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "FC Utrecht",
-      "team2": "ADO Den Haag",
-      "date": "2027-02-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "AZ",
-      "team2": "Fortuna Sittard",
-      "date": "2027-02-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "SC Heerenveen",
-      "team2": "Willem II Tilburg",
-      "date": "2027-02-20",
-      "time": "00:00"
+      "team1": "Telstar 1963",
+      "team2": "SC Heerenveen",
+      "date": "2027-02-14",
+      "time": "15:45"
     },
     {
       "team1": "PEC Zwolle",
       "team2": "FC Groningen",
-      "date": "2027-02-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "AFC Ajax",
-      "team2": "Go Ahead Eagles",
-      "date": "2027-02-20",
-      "time": "00:00"
+      "date": "2027-02-19",
+      "time": "19:00"
     },
     {
       "team1": "PSV",
       "team2": "SC Cambuur-Leeuwarden",
       "date": "2027-02-20",
-      "time": "00:00"
+      "time": "15:30"
+    },
+    {
+      "team1": "Feyenoord Rotterdam",
+      "team2": "Telstar 1963",
+      "date": "2027-02-20",
+      "time": "17:45"
     },
     {
       "team1": "FC Twente '65",
       "team2": "SBV Excelsior",
       "date": "2027-02-20",
-      "time": "00:00"
+      "time": "19:00"
     },
     {
-      "team1": "Sparta Rotterdam",
-      "team2": "PSV",
-      "date": "2027-02-27",
-      "time": "00:00"
+      "team1": "SC Heerenveen",
+      "team2": "Willem II Tilburg",
+      "date": "2027-02-20",
+      "time": "20:00"
     },
     {
-      "team1": "NEC",
-      "team2": "AZ",
-      "date": "2027-02-27",
-      "time": "00:00"
+      "team1": "FC Utrecht",
+      "team2": "ADO Den Haag",
+      "date": "2027-02-21",
+      "time": "11:15"
     },
     {
-      "team1": "SC Cambuur-Leeuwarden",
-      "team2": "PEC Zwolle",
-      "date": "2027-02-27",
-      "time": "00:00"
+      "team1": "AFC Ajax",
+      "team2": "Go Ahead Eagles",
+      "date": "2027-02-21",
+      "time": "13:30"
+    },
+    {
+      "team1": "AZ",
+      "team2": "Fortuna Sittard",
+      "date": "2027-02-21",
+      "time": "15:45"
+    },
+    {
+      "team1": "Fortuna Sittard",
+      "team2": "FC Utrecht",
+      "date": "2027-02-26",
+      "time": "19:00"
     },
     {
       "team1": "SBV Excelsior",
       "team2": "SC Heerenveen",
       "date": "2027-02-27",
-      "time": "00:00"
-    },
-    {
-      "team1": "ADO Den Haag",
-      "team2": "FC Twente '65",
-      "date": "2027-02-27",
-      "time": "00:00"
-    },
-    {
-      "team1": "AFC Ajax",
-      "team2": "Feyenoord Rotterdam",
-      "date": "2027-02-27",
-      "time": "00:00"
-    },
-    {
-      "team1": "Willem II Tilburg",
-      "team2": "FC Groningen",
-      "date": "2027-02-27",
-      "time": "00:00"
-    },
-    {
-      "team1": "Fortuna Sittard",
-      "team2": "FC Utrecht",
-      "date": "2027-02-27",
-      "time": "00:00"
+      "time": "15:30"
     },
     {
       "team1": "Telstar 1963",
       "team2": "Go Ahead Eagles",
       "date": "2027-02-27",
-      "time": "00:00"
+      "time": "17:45"
     },
     {
-      "team1": "FC Twente '65",
+      "team1": "ADO Den Haag",
+      "team2": "FC Twente '65",
+      "date": "2027-02-27",
+      "time": "19:00"
+    },
+    {
+      "team1": "Willem II Tilburg",
+      "team2": "FC Groningen",
+      "date": "2027-02-27",
+      "time": "20:00"
+    },
+    {
+      "team1": "Sparta Rotterdam",
+      "team2": "PSV",
+      "date": "2027-02-28",
+      "time": "11:15"
+    },
+    {
+      "team1": "SC Cambuur-Leeuwarden",
+      "team2": "PEC Zwolle",
+      "date": "2027-02-28",
+      "time": "13:30"
+    },
+    {
+      "team1": "AFC Ajax",
+      "team2": "Feyenoord Rotterdam",
+      "date": "2027-02-28",
+      "time": "13:30"
+    },
+    {
+      "team1": "NEC",
       "team2": "AZ",
-      "date": "2027-03-06",
-      "time": "00:00"
-    },
-    {
-      "team1": "Feyenoord Rotterdam",
-      "team2": "SC Heerenveen",
-      "date": "2027-03-06",
-      "time": "00:00"
+      "date": "2027-02-28",
+      "time": "15:45"
     },
     {
       "team1": "Go Ahead Eagles",
       "team2": "SBV Excelsior",
-      "date": "2027-03-06",
-      "time": "00:00"
+      "date": "2027-03-05",
+      "time": "19:00"
     },
     {
       "team1": "PSV",
       "team2": "FC Utrecht",
       "date": "2027-03-06",
-      "time": "00:00"
+      "time": "15:30"
     },
     {
-      "team1": "ADO Den Haag",
-      "team2": "AFC Ajax",
+      "team1": "FC Twente '65",
+      "team2": "AZ",
       "date": "2027-03-06",
-      "time": "00:00"
+      "time": "17:45"
     },
     {
       "team1": "FC Groningen",
       "team2": "Telstar 1963",
       "date": "2027-03-06",
-      "time": "00:00"
+      "time": "19:00"
+    },
+    {
+      "team1": "Feyenoord Rotterdam",
+      "team2": "SC Heerenveen",
+      "date": "2027-03-06",
+      "time": "20:00"
+    },
+    {
+      "team1": "ADO Den Haag",
+      "team2": "AFC Ajax",
+      "date": "2027-03-07",
+      "time": "11:15"
     },
     {
       "team1": "PEC Zwolle",
       "team2": "Willem II Tilburg",
-      "date": "2027-03-06",
-      "time": "00:00"
-    },
-    {
-      "team1": "Fortuna Sittard",
-      "team2": "NEC",
-      "date": "2027-03-06",
-      "time": "00:00"
+      "date": "2027-03-07",
+      "time": "13:30"
     },
     {
       "team1": "Sparta Rotterdam",
       "team2": "SC Cambuur-Leeuwarden",
-      "date": "2027-03-06",
-      "time": "00:00"
+      "date": "2027-03-07",
+      "time": "13:30"
     },
     {
-      "team1": "AFC Ajax",
-      "team2": "PEC Zwolle",
-      "date": "2027-03-13",
-      "time": "00:00"
-    },
-    {
-      "team1": "SC Cambuur-Leeuwarden",
-      "team2": "ADO Den Haag",
-      "date": "2027-03-13",
-      "time": "00:00"
-    },
-    {
-      "team1": "SBV Excelsior",
+      "team1": "Fortuna Sittard",
       "team2": "NEC",
-      "date": "2027-03-13",
-      "time": "00:00"
+      "date": "2027-03-07",
+      "time": "15:45"
     },
     {
-      "team1": "Go Ahead Eagles",
-      "team2": "Feyenoord Rotterdam",
-      "date": "2027-03-13",
-      "time": "00:00"
-    },
-    {
-      "team1": "Telstar 1963",
-      "team2": "PSV",
-      "date": "2027-03-13",
-      "time": "00:00"
-    },
-    {
-      "team1": "AZ",
-      "team2": "Sparta Rotterdam",
-      "date": "2027-03-13",
-      "time": "00:00"
-    },
-    {
-      "team1": "Willem II Tilburg",
-      "team2": "FC Twente '65",
-      "date": "2027-03-13",
-      "time": "00:00"
+      "team1": "SC Heerenveen",
+      "team2": "Fortuna Sittard",
+      "date": "2027-03-12",
+      "time": "19:00"
     },
     {
       "team1": "FC Utrecht",
       "team2": "FC Groningen",
       "date": "2027-03-13",
-      "time": "00:00"
+      "time": "15:30"
     },
     {
-      "team1": "SC Heerenveen",
-      "team2": "Fortuna Sittard",
+      "team1": "Go Ahead Eagles",
+      "team2": "Feyenoord Rotterdam",
       "date": "2027-03-13",
-      "time": "00:00"
+      "time": "17:45"
+    },
+    {
+      "team1": "Telstar 1963",
+      "team2": "PSV",
+      "date": "2027-03-13",
+      "time": "20:00"
+    },
+    {
+      "team1": "SC Cambuur-Leeuwarden",
+      "team2": "ADO Den Haag",
+      "date": "2027-03-14",
+      "time": "11:15"
+    },
+    {
+      "team1": "SBV Excelsior",
+      "team2": "NEC",
+      "date": "2027-03-14",
+      "time": "13:30"
+    },
+    {
+      "team1": "AZ",
+      "team2": "Sparta Rotterdam",
+      "date": "2027-03-14",
+      "time": "13:30"
+    },
+    {
+      "team1": "AFC Ajax",
+      "team2": "PEC Zwolle",
+      "date": "2027-03-14",
+      "time": "15:45"
+    },
+    {
+      "team1": "Willem II Tilburg",
+      "team2": "FC Twente '65",
+      "date": "2027-03-14",
+      "time": "19:00"
     },
     {
       "team1": "FC Utrecht",
       "team2": "Sparta Rotterdam",
-      "date": "2027-03-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "Feyenoord Rotterdam",
-      "team2": "SC Cambuur-Leeuwarden",
-      "date": "2027-03-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "AZ",
-      "team2": "SBV Excelsior",
-      "date": "2027-03-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "PEC Zwolle",
-      "team2": "SC Heerenveen",
-      "date": "2027-03-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "Telstar 1963",
-      "team2": "Fortuna Sittard",
-      "date": "2027-03-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "NEC",
-      "team2": "AFC Ajax",
-      "date": "2027-03-20",
-      "time": "00:00"
-    },
-    {
-      "team1": "FC Groningen",
-      "team2": "PSV",
-      "date": "2027-03-20",
-      "time": "00:00"
+      "date": "2027-03-19",
+      "time": "19:00"
     },
     {
       "team1": "ADO Den Haag",
       "team2": "Willem II Tilburg",
       "date": "2027-03-20",
-      "time": "00:00"
+      "time": "15:30"
     },
     {
-      "team1": "FC Twente '65",
-      "team2": "Go Ahead Eagles",
+      "team1": "Telstar 1963",
+      "team2": "Fortuna Sittard",
       "date": "2027-03-20",
-      "time": "00:00"
+      "time": "17:45"
     },
     {
-      "team1": "PSV",
-      "team2": "AZ",
-      "date": "2027-04-03",
-      "time": "00:00"
+      "team1": "FC Groningen",
+      "team2": "PSV",
+      "date": "2027-03-20",
+      "time": "19:00"
+    },
+    {
+      "team1": "PEC Zwolle",
+      "team2": "SC Heerenveen",
+      "date": "2027-03-20",
+      "time": "20:00"
+    },
+    {
+      "team1": "Feyenoord Rotterdam",
+      "team2": "SC Cambuur-Leeuwarden",
+      "date": "2027-03-21",
+      "time": "11:15"
+    },
+    {
+      "team1": "AZ",
+      "team2": "SBV Excelsior",
+      "date": "2027-03-21",
+      "time": "13:30"
+    },
+    {
+      "team1": "FC Twente '65",
+      "team2": "Go Ahead Eagles",
+      "date": "2027-03-21",
+      "time": "13:30"
+    },
+    {
+      "team1": "NEC",
+      "team2": "AFC Ajax",
+      "date": "2027-03-21",
+      "time": "15:45"
     },
     {
       "team1": "Fortuna Sittard",
       "team2": "Feyenoord Rotterdam",
       "date": "2027-04-03",
-      "time": "00:00"
+      "time": "14:30"
     },
     {
-      "team1": "SC Heerenveen",
-      "team2": "FC Groningen",
+      "team1": "Go Ahead Eagles",
+      "team2": "NEC",
       "date": "2027-04-03",
-      "time": "00:00"
+      "time": "16:45"
     },
     {
-      "team1": "AFC Ajax",
-      "team2": "FC Twente '65",
+      "team1": "PSV",
+      "team2": "AZ",
       "date": "2027-04-03",
-      "time": "00:00"
+      "time": "18:00"
     },
     {
       "team1": "SC Cambuur-Leeuwarden",
       "team2": "Telstar 1963",
       "date": "2027-04-03",
-      "time": "00:00"
+      "time": "18:00"
     },
     {
       "team1": "SBV Excelsior",
       "team2": "PEC Zwolle",
       "date": "2027-04-03",
-      "time": "00:00"
-    },
-    {
-      "team1": "Sparta Rotterdam",
-      "team2": "ADO Den Haag",
-      "date": "2027-04-03",
-      "time": "00:00"
-    },
-    {
-      "team1": "Go Ahead Eagles",
-      "team2": "NEC",
-      "date": "2027-04-03",
-      "time": "00:00"
+      "time": "19:00"
     },
     {
       "team1": "Willem II Tilburg",
       "team2": "FC Utrecht",
-      "date": "2027-04-03",
-      "time": "00:00"
+      "date": "2027-04-04",
+      "time": "10:15"
     },
     {
-      "team1": "ADO Den Haag",
-      "team2": "Feyenoord Rotterdam",
-      "date": "2027-04-10",
-      "time": "00:00"
+      "team1": "SC Heerenveen",
+      "team2": "FC Groningen",
+      "date": "2027-04-04",
+      "time": "12:30"
+    },
+    {
+      "team1": "Sparta Rotterdam",
+      "team2": "ADO Den Haag",
+      "date": "2027-04-04",
+      "time": "12:30"
+    },
+    {
+      "team1": "AFC Ajax",
+      "team2": "FC Twente '65",
+      "date": "2027-04-04",
+      "time": "14:45"
+    },
+    {
+      "team1": "FC Groningen",
+      "team2": "SBV Excelsior",
+      "date": "2027-04-09",
+      "time": "18:00"
     },
     {
       "team1": "SC Cambuur-Leeuwarden",
       "team2": "Fortuna Sittard",
       "date": "2027-04-10",
-      "time": "00:00"
-    },
-    {
-      "team1": "NEC",
-      "team2": "SC Heerenveen",
-      "date": "2027-04-10",
-      "time": "00:00"
-    },
-    {
-      "team1": "FC Groningen",
-      "team2": "SBV Excelsior",
-      "date": "2027-04-10",
-      "time": "00:00"
-    },
-    {
-      "team1": "Willem II Tilburg",
-      "team2": "AZ",
-      "date": "2027-04-10",
-      "time": "00:00"
-    },
-    {
-      "team1": "FC Utrecht",
-      "team2": "AFC Ajax",
-      "date": "2027-04-10",
-      "time": "00:00"
-    },
-    {
-      "team1": "Telstar 1963",
-      "team2": "FC Twente '65",
-      "date": "2027-04-10",
-      "time": "00:00"
+      "time": "14:30"
     },
     {
       "team1": "PEC Zwolle",
       "team2": "PSV",
       "date": "2027-04-10",
-      "time": "00:00"
+      "time": "16:45"
     },
     {
       "team1": "Sparta Rotterdam",
       "team2": "Go Ahead Eagles",
       "date": "2027-04-10",
-      "time": "00:00"
+      "time": "19:00"
+    },
+    {
+      "team1": "ADO Den Haag",
+      "team2": "Feyenoord Rotterdam",
+      "date": "2027-04-11",
+      "time": "10:15"
+    },
+    {
+      "team1": "NEC",
+      "team2": "SC Heerenveen",
+      "date": "2027-04-11",
+      "time": "12:30"
+    },
+    {
+      "team1": "FC Utrecht",
+      "team2": "AFC Ajax",
+      "date": "2027-04-11",
+      "time": "12:30"
+    },
+    {
+      "team1": "Willem II Tilburg",
+      "team2": "AZ",
+      "date": "2027-04-11",
+      "time": "14:45"
+    },
+    {
+      "team1": "Telstar 1963",
+      "team2": "FC Twente '65",
+      "date": "2027-04-11",
+      "time": "18:00"
     },
     {
       "team1": "FC Twente '65",
       "team2": "NEC",
-      "date": "2027-04-24",
-      "time": "00:00"
-    },
-    {
-      "team1": "SC Heerenveen",
-      "team2": "ADO Den Haag",
-      "date": "2027-04-24",
-      "time": "00:00"
-    },
-    {
-      "team1": "SBV Excelsior",
-      "team2": "Willem II Tilburg",
-      "date": "2027-04-24",
-      "time": "00:00"
-    },
-    {
-      "team1": "Go Ahead Eagles",
-      "team2": "FC Utrecht",
-      "date": "2027-04-24",
-      "time": "00:00"
+      "date": "2027-04-23",
+      "time": "18:00"
     },
     {
       "team1": "AZ",
       "team2": "SC Cambuur-Leeuwarden",
       "date": "2027-04-24",
-      "time": "00:00"
-    },
-    {
-      "team1": "PEC Zwolle",
-      "team2": "Telstar 1963",
-      "date": "2027-04-24",
-      "time": "00:00"
+      "time": "14:30"
     },
     {
       "team1": "Fortuna Sittard",
       "team2": "FC Groningen",
       "date": "2027-04-24",
-      "time": "00:00"
+      "time": "16:45"
     },
     {
       "team1": "Feyenoord Rotterdam",
       "team2": "Sparta Rotterdam",
       "date": "2027-04-24",
-      "time": "00:00"
+      "time": "18:00"
+    },
+    {
+      "team1": "PEC Zwolle",
+      "team2": "Telstar 1963",
+      "date": "2027-04-24",
+      "time": "19:00"
+    },
+    {
+      "team1": "Go Ahead Eagles",
+      "team2": "FC Utrecht",
+      "date": "2027-04-25",
+      "time": "10:15"
+    },
+    {
+      "team1": "SBV Excelsior",
+      "team2": "Willem II Tilburg",
+      "date": "2027-04-25",
+      "time": "12:30"
     },
     {
       "team1": "PSV",
       "team2": "AFC Ajax",
-      "date": "2027-04-24",
-      "time": "00:00"
+      "date": "2027-04-25",
+      "time": "12:30"
     },
     {
-      "team1": "Go Ahead Eagles",
-      "team2": "PSV",
+      "team1": "SC Heerenveen",
+      "team2": "ADO Den Haag",
+      "date": "2027-04-25",
+      "time": "14:45"
+    },
+    {
+      "team1": "SBV Excelsior",
+      "team2": "SC Cambuur-Leeuwarden",
+      "date": "2027-04-30",
+      "time": "18:00"
+    },
+    {
+      "team1": "Feyenoord Rotterdam",
+      "team2": "Willem II Tilburg",
       "date": "2027-05-01",
-      "time": "00:00"
+      "time": "14:30"
     },
     {
       "team1": "SC Heerenveen",
       "team2": "FC Utrecht",
       "date": "2027-05-01",
-      "time": "00:00"
+      "time": "16:45"
     },
     {
-      "team1": "Sparta Rotterdam",
-      "team2": "FC Twente '65",
+      "team1": "Go Ahead Eagles",
+      "team2": "PSV",
       "date": "2027-05-01",
-      "time": "00:00"
-    },
-    {
-      "team1": "FC Groningen",
-      "team2": "ADO Den Haag",
-      "date": "2027-05-01",
-      "time": "00:00"
+      "time": "18:00"
     },
     {
       "team1": "NEC",
       "team2": "PEC Zwolle",
       "date": "2027-05-01",
-      "time": "00:00"
-    },
-    {
-      "team1": "AFC Ajax",
-      "team2": "Fortuna Sittard",
-      "date": "2027-05-01",
-      "time": "00:00"
-    },
-    {
-      "team1": "SBV Excelsior",
-      "team2": "SC Cambuur-Leeuwarden",
-      "date": "2027-05-01",
-      "time": "00:00"
+      "time": "19:00"
     },
     {
       "team1": "Telstar 1963",
       "team2": "AZ",
-      "date": "2027-05-01",
-      "time": "00:00"
+      "date": "2027-05-02",
+      "time": "10:15"
     },
     {
-      "team1": "Feyenoord Rotterdam",
-      "team2": "Willem II Tilburg",
-      "date": "2027-05-01",
-      "time": "00:00"
+      "team1": "Sparta Rotterdam",
+      "team2": "FC Twente '65",
+      "date": "2027-05-02",
+      "time": "12:30"
     },
     {
-      "team1": "PSV",
-      "team2": "SBV Excelsior",
-      "date": "2027-05-08",
-      "time": "00:00"
+      "team1": "FC Groningen",
+      "team2": "ADO Den Haag",
+      "date": "2027-05-02",
+      "time": "12:30"
     },
     {
-      "team1": "FC Utrecht",
-      "team2": "Feyenoord Rotterdam",
-      "date": "2027-05-08",
-      "time": "00:00"
-    },
-    {
-      "team1": "FC Twente '65",
-      "team2": "FC Groningen",
-      "date": "2027-05-08",
-      "time": "00:00"
-    },
-    {
-      "team1": "PEC Zwolle",
-      "team2": "Sparta Rotterdam",
-      "date": "2027-05-08",
-      "time": "00:00"
-    },
-    {
-      "team1": "Fortuna Sittard",
-      "team2": "Go Ahead Eagles",
-      "date": "2027-05-08",
-      "time": "00:00"
-    },
-    {
-      "team1": "SC Cambuur-Leeuwarden",
-      "team2": "SC Heerenveen",
-      "date": "2027-05-08",
-      "time": "00:00"
-    },
-    {
-      "team1": "AZ",
-      "team2": "AFC Ajax",
-      "date": "2027-05-08",
-      "time": "00:00"
+      "team1": "AFC Ajax",
+      "team2": "Fortuna Sittard",
+      "date": "2027-05-02",
+      "time": "14:45"
     },
     {
       "team1": "ADO Den Haag",
       "team2": "NEC",
       "date": "2027-05-08",
-      "time": "00:00"
+      "time": "14:30"
+    },
+    {
+      "team1": "PEC Zwolle",
+      "team2": "Sparta Rotterdam",
+      "date": "2027-05-08",
+      "time": "16:45"
+    },
+    {
+      "team1": "PSV",
+      "team2": "SBV Excelsior",
+      "date": "2027-05-08",
+      "time": "18:00"
     },
     {
       "team1": "Willem II Tilburg",
       "team2": "Telstar 1963",
       "date": "2027-05-08",
-      "time": "00:00"
+      "time": "18:00"
+    },
+    {
+      "team1": "Fortuna Sittard",
+      "team2": "Go Ahead Eagles",
+      "date": "2027-05-08",
+      "time": "19:00"
+    },
+    {
+      "team1": "FC Utrecht",
+      "team2": "Feyenoord Rotterdam",
+      "date": "2027-05-09",
+      "time": "10:15"
+    },
+    {
+      "team1": "SC Cambuur-Leeuwarden",
+      "team2": "SC Heerenveen",
+      "date": "2027-05-09",
+      "time": "12:30"
+    },
+    {
+      "team1": "AZ",
+      "team2": "AFC Ajax",
+      "date": "2027-05-09",
+      "time": "12:30"
+    },
+    {
+      "team1": "FC Twente '65",
+      "team2": "FC Groningen",
+      "date": "2027-05-09",
+      "time": "14:45"
     },
     {
       "team1": "AZ",

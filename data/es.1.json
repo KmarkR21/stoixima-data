@@ -2143,12 +2143,6 @@
       "time": "15:15"
     },
     {
-      "team1": "Valencia CF",
-      "team2": "Málaga CF",
-      "date": "2027-01-09",
-      "time": "17:30"
-    },
-    {
       "team1": "Real Madrid CF",
       "team2": "Levante UD",
       "date": "2027-01-09",
@@ -2163,6 +2157,12 @@
     {
       "team1": "RCD Espanyol de Barcelona",
       "team2": "Real Betis Balompié",
+      "date": "2027-01-10",
+      "time": "15:15"
+    },
+    {
+      "team1": "Valencia CF",
+      "team2": "Málaga CF",
       "date": "2027-01-10",
       "time": "15:15"
     },
