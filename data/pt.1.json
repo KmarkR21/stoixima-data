@@ -1612,7 +1612,13 @@
       "team1": "CD Santa Clara",
       "team2": "CF Estrela da Amadora",
       "date": "2026-12-27",
-      "time": "15:30"
+      "time": "15:30",
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "team1": "CS Marítimo",
