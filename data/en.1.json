@@ -2032,7 +2032,13 @@
       "team1": "Crystal Palace FC",
       "team2": "Arsenal FC",
       "date": "2026-12-27",
-      "time": "19:00"
+      "time": "19:00",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Hull City AFC",
