@@ -2008,37 +2008,19 @@
       "team1": "Coventry City FC",
       "team2": "Chelsea FC",
       "date": "2026-12-27",
-      "time": "14:00",
-      "score": {
-        "ft": [
-          1,
-          3
-        ]
-      }
+      "time": "14:00"
     },
     {
       "team1": "Manchester United FC",
       "team2": "Nottingham Forest FC",
       "date": "2026-12-27",
-      "time": "16:30",
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
+      "time": "16:30"
     },
     {
       "team1": "Crystal Palace FC",
       "team2": "Arsenal FC",
       "date": "2026-12-27",
-      "time": "19:00",
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "time": "19:00"
     },
     {
       "team1": "Hull City AFC",
