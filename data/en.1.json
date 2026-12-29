@@ -2044,19 +2044,37 @@
       "team1": "Hull City AFC",
       "team2": "Leeds United FC",
       "date": "2026-12-29",
-      "time": "19:30"
+      "time": "19:30",
+      "score": {
+        "ft": [
+          0,
+          5
+        ]
+      }
     },
     {
       "team1": "Tottenham Hotspur FC",
       "team2": "Brighton & Hove Albion FC",
       "date": "2026-12-29",
-      "time": "19:30"
+      "time": "19:30",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Everton FC",
       "team2": "Manchester City FC",
       "date": "2026-12-29",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "Fulham FC",

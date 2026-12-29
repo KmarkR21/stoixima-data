@@ -3316,73 +3316,145 @@
       "team1": "Wrexham AFC",
       "team2": "Blackburn Rovers FC",
       "date": "2026-12-29",
-      "time": "18:00"
+      "time": "18:00",
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "team1": "West Bromwich Albion FC",
       "team2": "Preston North End FC",
       "date": "2026-12-29",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          0,
+          6
+        ]
+      }
     },
     {
       "team1": "Derby County FC",
       "team2": "Sheffield United FC",
       "date": "2026-12-29",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "Swansea City AFC",
       "team2": "Queens Park Rangers FC",
       "date": "2026-12-29",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "Watford FC",
       "team2": "Wolverhampton Wanderers FC",
       "date": "2026-12-29",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "Norwich City FC",
       "team2": "Charlton Athletic FC",
       "date": "2026-12-29",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "team1": "Burnley FC",
       "team2": "Lincoln City FC",
       "date": "2026-12-29",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "team1": "Middlesbrough FC",
       "team2": "Bolton Wanderers FC",
       "date": "2026-12-29",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "team1": "Bristol City FC",
       "team2": "Stoke City FC",
       "date": "2026-12-29",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          0,
+          3
+        ]
+      }
     },
     {
       "team1": "Millwall FC",
       "team2": "Portsmouth FC",
       "date": "2026-12-29",
-      "time": "19:45"
+      "time": "19:45",
+      "score": {
+        "ft": [
+          4,
+          2
+        ]
+      }
     },
     {
       "team1": "Birmingham City FC",
       "team2": "Cardiff City FC",
       "date": "2026-12-29",
-      "time": "20:00"
+      "time": "20:00",
+      "score": {
+        "ft": [
+          3,
+          4
+        ]
+      }
     },
     {
       "team1": "Southampton FC",
       "team2": "West Ham United FC",
       "date": "2026-12-29",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          0,
+          3
+        ]
+      }
     },
     {
       "team1": "Millwall FC",

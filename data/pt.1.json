@@ -1660,13 +1660,25 @@
       "team1": "Casa Pia AC",
       "team2": "FC Famalicão",
       "date": "2026-12-29",
-      "time": "18:45"
+      "time": "18:45",
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "team1": "Sport Lisboa e Benfica",
       "team2": "Sporting Clube de Portugal",
       "date": "2026-12-29",
-      "time": "20:45"
+      "time": "20:45",
+      "score": {
+        "ft": [
+          3,
+          1
+        ]
+      }
     },
     {
       "team1": "GD Estoril Praia",
