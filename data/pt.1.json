@@ -1819,28 +1819,22 @@
       "time": "20:45"
     },
     {
-      "team1": "CF Estrela da Amadora",
-      "team2": "FC Alverca",
-      "date": "2027-01-24",
-      "time": "00:00"
+      "team1": "CD Santa Clara",
+      "team2": "Académico de Viseu FC",
+      "date": "2027-01-23",
+      "time": "15:30"
     },
     {
-      "team1": "Moreirense FC",
-      "team2": "FC Arouca",
-      "date": "2027-01-24",
-      "time": "00:00"
-    },
-    {
-      "team1": "GD Estoril Praia",
-      "team2": "CD Nacional",
-      "date": "2027-01-24",
-      "time": "00:00"
+      "team1": "Gil Vicente FC",
+      "team2": "Sporting Clube de Braga",
+      "date": "2027-01-23",
+      "time": "18:00"
     },
     {
       "team1": "FC Porto",
       "team2": "Rio Ave FC",
-      "date": "2027-01-24",
-      "time": "00:00"
+      "date": "2027-01-23",
+      "time": "20:30"
     },
     {
       "team1": "Sport Lisboa e Benfica",
@@ -1849,28 +1843,34 @@
       "time": "00:00"
     },
     {
-      "team1": "CD Santa Clara",
-      "team2": "Académico de Viseu FC",
+      "team1": "Moreirense FC",
+      "team2": "FC Arouca",
       "date": "2027-01-24",
-      "time": "00:00"
+      "time": "15:30"
+    },
+    {
+      "team1": "GD Estoril Praia",
+      "team2": "CD Nacional",
+      "date": "2027-01-24",
+      "time": "15:30"
     },
     {
       "team1": "CS Marítimo",
       "team2": "FC Famalicão",
       "date": "2027-01-24",
-      "time": "00:00"
-    },
-    {
-      "team1": "Gil Vicente FC",
-      "team2": "Sporting Clube de Braga",
-      "date": "2027-01-24",
-      "time": "00:00"
+      "time": "15:30"
     },
     {
       "team1": "Vitória SC",
       "team2": "Sporting Clube de Portugal",
       "date": "2027-01-24",
-      "time": "00:00"
+      "time": "18:00"
+    },
+    {
+      "team1": "CF Estrela da Amadora",
+      "team2": "FC Alverca",
+      "date": "2027-01-24",
+      "time": "20:30"
     },
     {
       "team1": "Casa Pia AC",
