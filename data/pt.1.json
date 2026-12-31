@@ -1684,7 +1684,13 @@
       "team1": "GD Estoril Praia",
       "team2": "FC Alverca",
       "date": "2026-12-30",
-      "time": "20:15"
+      "time": "20:15",
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "team1": "Sporting Clube de Portugal",
