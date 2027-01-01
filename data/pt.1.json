@@ -1837,12 +1837,6 @@
       "time": "20:30"
     },
     {
-      "team1": "Sport Lisboa e Benfica",
-      "team2": "Casa Pia AC",
-      "date": "2027-01-24",
-      "time": "00:00"
-    },
-    {
       "team1": "Moreirense FC",
       "team2": "FC Arouca",
       "date": "2027-01-24",
@@ -1871,6 +1865,12 @@
       "team2": "FC Alverca",
       "date": "2027-01-24",
       "time": "20:30"
+    },
+    {
+      "team1": "Sport Lisboa e Benfica",
+      "team2": "Casa Pia AC",
+      "date": "2027-01-25",
+      "time": "20:15"
     },
     {
       "team1": "Casa Pia AC",
