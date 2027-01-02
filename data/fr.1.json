@@ -1516,7 +1516,13 @@
       "team1": "Stade Brestois 29",
       "team2": "Olympique de Marseille",
       "date": "2027-01-02",
-      "time": "16:00"
+      "time": "16:00",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "ES Troyes AC",

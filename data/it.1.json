@@ -1924,25 +1924,49 @@
       "team1": "Cagliari Calcio",
       "team2": "Genoa CFC",
       "date": "2027-01-02",
-      "time": "11:30"
+      "time": "11:30",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "Torino FC",
       "team2": "Venezia FC",
       "date": "2027-01-02",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "ACF Fiorentina",
       "team2": "SS Lazio",
       "date": "2027-01-02",
-      "time": "14:00"
+      "time": "14:00",
+      "score": {
+        "ft": [
+          5,
+          2
+        ]
+      }
     },
     {
       "team1": "AS Roma",
       "team2": "Frosinone Calcio",
       "date": "2027-01-02",
-      "time": "17:00"
+      "time": "17:00",
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "team1": "AC Monza",

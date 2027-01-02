@@ -2068,13 +2068,25 @@
       "team1": "Rayo Vallecano de Madrid",
       "team2": "Club Atlético de Madrid",
       "date": "2027-01-02",
-      "time": "13:00"
+      "time": "13:00",
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "team1": "Levante UD",
       "team2": "Valencia CF",
       "date": "2027-01-02",
-      "time": "15:15"
+      "time": "15:15",
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "team1": "Real Sociedad de Fútbol",
