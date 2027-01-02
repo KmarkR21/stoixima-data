@@ -1624,37 +1624,19 @@
       "team1": "CS Marítimo",
       "team2": "Sporting Clube de Braga",
       "date": "2026-12-28",
-      "time": "18:00",
-      "score": {
-        "ft": [
-          0,
-          2
-        ]
-      }
+      "time": "18:00"
     },
     {
       "team1": "Gil Vicente FC",
       "team2": "FC Arouca",
       "date": "2026-12-28",
-      "time": "18:45",
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "time": "18:45"
     },
     {
       "team1": "FC Porto",
       "team2": "CD Nacional",
       "date": "2026-12-28",
-      "time": "20:45",
-      "score": {
-        "ft": [
-          3,
-          1
-        ]
-      }
+      "time": "20:45"
     },
     {
       "team1": "Casa Pia AC",
@@ -1684,13 +1666,7 @@
       "team1": "GD Estoril Praia",
       "team2": "FC Alverca",
       "date": "2026-12-30",
-      "time": "20:15",
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "time": "20:15"
     },
     {
       "team1": "Sporting Clube de Portugal",
