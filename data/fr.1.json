@@ -1789,32 +1789,8 @@
       "time": "00:00"
     },
     {
-      "team1": "Paris FC",
-      "team2": "ES Troyes AC",
-      "date": "2027-02-13",
-      "time": "00:00"
-    },
-    {
       "team1": "Le Mans FC",
       "team2": "Paris Saint-Germain FC",
-      "date": "2027-02-13",
-      "time": "00:00"
-    },
-    {
-      "team1": "FC Lorient",
-      "team2": "Le Havre AC",
-      "date": "2027-02-13",
-      "time": "00:00"
-    },
-    {
-      "team1": "AJ Auxerre",
-      "team2": "RC Strasbourg Alsace",
-      "date": "2027-02-13",
-      "time": "00:00"
-    },
-    {
-      "team1": "Toulouse FC",
-      "team2": "AS Monaco FC",
       "date": "2027-02-13",
       "time": "00:00"
     },
@@ -1835,6 +1811,30 @@
       "team2": "Racing Club de Lens",
       "date": "2027-02-13",
       "time": "00:00"
+    },
+    {
+      "team1": "Paris FC",
+      "team2": "ES Troyes AC",
+      "date": "2027-02-13",
+      "time": "19:45"
+    },
+    {
+      "team1": "FC Lorient",
+      "team2": "Le Havre AC",
+      "date": "2027-02-13",
+      "time": "19:45"
+    },
+    {
+      "team1": "AJ Auxerre",
+      "team2": "RC Strasbourg Alsace",
+      "date": "2027-02-13",
+      "time": "19:45"
+    },
+    {
+      "team1": "Toulouse FC",
+      "team2": "AS Monaco FC",
+      "date": "2027-02-14",
+      "time": "14:00"
     },
     {
       "team1": "Angers SCO",
